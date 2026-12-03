@@ -3,13 +3,9 @@
     <head>
         <title>Sweet Substitutes</title>
         <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Pictures of ingredients and a form for recipe comments.">
         <link rel="stylesheet" href="SweetSub.css">
-        <style>
-            figcaption { font-weight: none;
-             font-style: italic;
-             font-size: 0.75em;
-            }
-        </style>
     </head>
     <body>
         <header>
@@ -34,55 +30,52 @@
                 aims to bring awareness to alternative ingredients
                 for baking sweet treats in consideration for those
                 with allergies. Some of the nine most common types 
-                of allergies are shown in the image on the right. 
+                of allergies are shown in the image on the middle. 
                 Four of them (peanuts, wheat, dairy, and eggs) are 
                 common ingredients used in baking. Replacing them 
                 with alternative ingredients allows even more people 
                 to enjoy a sweet snack. 
                 A list of alternative ingredients can be found either
-                on the recipe itself, or on the Misc. page. 
+                on the recipe itself, or on the Misc. page. All recipes 
+                have alternations from the originals in consideration of 
+                allergies, but please feel free to also check out the 
+                original sources. 
             </p>
             <br><br>
-            <figure class="float">
+            <figure class="index_picture">
                 <img src="allergies.webp" height="350" width="300" alt="An image broken up into nine sections
                     showing peanuts, tree nuts, soy, shellfish, wheat, dairy, eggs, fish, and sesame as the most common food allergies.">
-                <figcaption>
-                     Disclaimer: Image from FoodUnfolded
-                </figcaption>
-            </figure>
-            <figure class="float3">
-                <img src="ingredients.jpg" height="300" width="450" alt="An image displaying multiple common ingredients used for baking.
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <img src="ingredients.jpg" height="300" width="400" alt="An image displaying multiple common ingredients used for baking.
                     Eggs, flour, sugar, strawberries, blueberries, raspberries, and butter are displayed.">
                 <figcaption>
-                     Disclaimer: Image from Lunchsense
+                     Disclaimer: Images from FoodUnfolded and Lunchsense
                 </figcaption>
             </figure>
-            <form method="post" action="#" class="float4">
-                    <h3>Rate Our Recipes!</h3> <br>
-                <label for="cEmail">E-mail:</label>
-                    <input type="email" id="cEmail" name="cEmail" required>
-                <label for="cPhone">Phone:</label>
-                    <input type="tel" id="cPhone" name="cPhone" maxlength="12"> 
-                <label for="rUsed">Recipe Used:</label>
-                    <input type="text" id="rUsed" name="rUsed" required> 
-                <label for="EFAI">Ease of Finding Alternative Ingredients: (Scale 1-10, 10 is easiest)</label>
-                    <input type="number" id="EFAI" name="EFAI" required min="1" max="10">
-                <label for="fprr">Final Product Result Rating: (Scale 1-10, 10 is perfect)</label>
-                    <input type="number" id="fprr" name="fprr" required min="1" max="10">
-                <label for="fpComments">Comments on Final Product:</label>
-                    <textarea id="fpComments name="fpComments" required rows="2" cols="30">
-                    </textarea>
-                    <input type="submit">
-            </form>
+            <section class="form_move">
+                <form method="post" action="#">
+                        <h3>Rate Our Recipes!</h3> <br>
+                    <label for="cEmail">E-mail:</label>
+                        <input type="email" id="cEmail" name="cEmail" required>
+                    <label for="cPhone">Phone:</label>
+                        <input type="tel" id="cPhone" name="cPhone" maxlength="12"> 
+                    <label for="rUsed">Recipe Used:</label>
+                        <input type="text" id="rUsed" name="rUsed" required> 
+                    <label for="EFAI">Ease of Finding Alternative Ingredients: (Scale 1-10, 10 is easiest)</label>
+                        <input type="number" id="EFAI" name="EFAI" required min="1" max="10">
+                    <label for="fprr">Final Product Result Rating: (Scale 1-10, 10 is perfect)</label>
+                        <input type="number" id="fprr" name="fprr" required min="1" max="10">
+                    <label for="fpComments">Comments on Final Product:</label>
+                        <textarea id="fpComments name="fpComments" required rows="2" cols="30">
+                        </textarea>
+                        <input type="submit">
+                </form>
+            </section>
         </main>
         <hr>
         <footer>
-            <i>
-                <small>
-                    Copyright &copy; 2026 Sweet Substitutes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <a href="mailto:Sweetsubstitutes@gmail.com">Sweetsubstitutes@gmail.com</a>
-                </small>
-            </i>
+            Copyright &copy; 2026 Sweet Substitutes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="mailto:Sweetsubstitutes@gmail.com">Sweetsubstitutes@gmail.com</a>
         </footer>
     </body>
 </html>
