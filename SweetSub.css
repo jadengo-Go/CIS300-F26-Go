@@ -102,6 +102,7 @@ form {
     flex-direction: column;
     flex-wrap: nowrap;
     width: 80%;
+    min-width: 0em;
     max-width: 20em;
     gap: 1em;
     grid-template-columns: 12em 1fr;
